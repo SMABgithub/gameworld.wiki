@@ -1,21 +1,21 @@
 SUPER MARIO WORLD:
-Super Mario Bros. The Hunt for the Magical Key (120)
-New Super Mario World: The Twelve Magic Orbs (112)
-New Super Mario World 2: Around the World (119)
-Classic Mario World: The Magical Crystals (113)
-Classic Mario World 2: The Great Alliance (120)
-Classic Mario World 3: The Finale (120)
-Super Mario World: The Princess Rescue
-Super Mario World: The Princess Rescue 2
-Super Mario Infinity: Mystery of the Magic Wand
-Super Mario Infinity 2: The Cursed Gem
-Super Mario Legacy (140)
-Mario Game
-100 Rooms of Enemies
-Super Mario 2D Land
-A Very Super Mario World
-Super Mario World: The Crown Tale
-Super Mario Bros. Peach's Adventure
+Super Mario Bros. The Hunt for the Magical Key (120 exits)
+New Super Mario World: The Twelve Magic Orbs (112 exits)
+New Super Mario World 2: Around the World (119 exits)
+Classic Mario World: The Magical Crystals (113 exits)
+Classic Mario World 2: The Great Alliance (120 exits)
+Classic Mario World 3: The Finale (120 exits)
+Super Mario World: The Princess Rescue (116 exits)
+Super Mario World: The Princess Rescue 2 (116 exits)
+Super Mario Infinity: Mystery of the Magic Wand (114 exits)
+Super Mario Infinity 2: The Cursed Gem (114 exits)
+Super Mario Legacy (140 exits)
+Mario Game (??? exits)
+100 Rooms of Enemies (100 short levels)
+Super Mario 2D Land (??? exits)
+A Very Super Mario World (120)
+Super Mario World: The Crown Tale (112 exits)
+Super Mario Bros. Peach's Adventure (61 exits)
 More Coming Soon...
 
 SUPER MARIO 64:
