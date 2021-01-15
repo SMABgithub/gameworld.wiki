@@ -12,10 +12,12 @@ Super Mario Infinity 2: The Cursed Gem (114 exits)
 Super Mario Legacy (140 exits)
 Mario Game (??? exits)
 100 Rooms of Enemies (100 short levels)
-Super Mario 2D Land (87 exits)
-A Very Super Mario World (120)
+A Very Super Mario World (120 exits)
 Super Mario World: The Crown Tale (112 exits)
 Super Mario Bros. Peach's Adventure (61 exits)
+Super Mario 2D Land (87 exits)
+A Super Mario Adventure (50 exits)
+A Super Mario Adventure (69 exits)
 More Coming Soon...
 
 SUPER MARIO 64:
