@@ -1,5 +1,18 @@
-SUPER MARIO WORLD:
+SUPER MARIO WORLD (EXITS ORDERED):
+Super Mario Legacy (140 exits)
 Super Mario Bros. The Hunt for the Magical Key (120 exits)
+A Very Super Mario World (120 exits)
+Super Mario World: The Crown Tale (112 exits)
+Super Luigi Land (108 exits)
+Super Mario Radish Kingdom Adventure (88 exits)
+Super Mario 2D Land (87 exits)
+Super Mario Bros. Peach's Adventure (61 exits)
+A Super Mario Adventure (50 exits)
+100 Rooms of Enemies (100 short levels - 1 exit)
+Mario Game (? exits - 3:35:23 gameplay)
+More Coming Soon...
+
+SUPER MARIO WORLD (SERIES ORDERED):
 New Super Mario World: The Twelve Magic Orbs (112 exits)
 New Super Mario World 2: Around the World (119 exits)
 Classic Mario World: The Magical Crystals (113 exits)
@@ -9,33 +22,24 @@ Super Mario World: The Princess Rescue (116 exits)
 Super Mario World: The Princess Rescue 2 (116 exits)
 Super Mario Infinity: Mystery of the Magic Wand (114 exits)
 Super Mario Infinity 2: The Cursed Gem (114 exits)
-Super Mario Legacy (140 exits)
-Mario Game (??? exits)
-100 Rooms of Enemies (100 short levels)
-A Very Super Mario World (120 exits)
-Super Mario World: The Crown Tale (112 exits)
-Super Mario Bros. Peach's Adventure (61 exits)
-Super Mario 2D Land (87 exits)
-A Super Mario Adventure (50 exits)
-A Super Mario Adventure (69 exits)
 More Coming Soon...
 
-SUPER MARIO 64:
-Super Mario 64 Remastered (123 stars)
-SM64: Star Revenge (FULL SERIE)
-SM64: Ztar Attack Rebooted (170 stars)
+SUPER MARIO 64 (STARS ORDERED):
+Super Mario 64: Star Revenge (FULL SERIE)
+Super Mario 64: Ztar Attack Rebooted (170 stars)
 Super Mario 74 (150 stars)
 Mario's Nightmare 64 (140 stars)
 Luigi and the Violet Stars (135 stars)
-SM64: The Green Stars (130 stars)
-Super Mario and the Cursed Castles (121)
-Super Mario Star Road (121)
-Super Mario 64 Land (131)
-Another Mario Adventure (120)
+Super Mario 64 Land (131 stars)
+Super Mario 64: The Green Stars (130 stars)
+Super Mario 64 Remastered (123 stars)
+Super Mario and the Cursed Castles (121 stars)
+Super Mario Star Road (121 stars)
+Another Mario Adventure (120 stars)
 More Coming Soon...
 
-NEW SUPER MARIO BROS SERIE:
-Newer Super Mario Bros. DS (DS - 80 levels)
-Super Mario: Endless Earth (DS - 8 giant levels)
-Super Mario Bros. The New Worlds (DS - 80 levels)
+NEW SUPER MARIO BROS SERIE (LEVELS ORDERED):
 Newer Super Mario Bros. Wii (Wii - 123 levels)
+Newer Super Mario Bros. DS (DS - 80 levels)
+Super Mario Bros. The New Worlds (DS - 80 levels)
+Super Mario: Endless Earth (DS - 8 giant levels)
