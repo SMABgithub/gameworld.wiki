@@ -8,7 +8,6 @@ Mario Game (104 exits)
 Super Mario Radish Kingdom Adventure (88 exits)
 Super Mario 2D Land (87 exits)
 Super Mario Bros. Peach's Adventure (61 exits)
-A Super Mario Adventure (50 exits)
 100 Rooms of Enemies (100 short levels - 1 exit)
 More Coming Soon...
 
